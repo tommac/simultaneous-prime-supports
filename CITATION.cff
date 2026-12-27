@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the article published in certXiv.org at https://certxiv.org/abs/certxiv:2612.00199v1."
+title: "Simultaneous Prime Supports for Unit Equations and Arithmetic Specializations"
+type: software
+authors:
+  - family-names: Maciejewski
+    given-names: Tom
+url: "https://certxiv.org/abs/certxiv:2612.00199v1"
+repository-code: "https://github.com/tommac/simultaneous-prime-supports"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Maciejewski
+      given-names: Tom
+  title: "Simultaneous Prime Supports for Unit Equations and Arithmetic Specializations"
+  journal: certXiv
+  year: 2026
+  url: "https://certxiv.org/abs/certxiv:2612.00199v1"
+  notes: "Published in certXiv.org, certxiv:2612.00199v1"
